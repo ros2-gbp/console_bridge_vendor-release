@@ -1,0 +1,45 @@
+ros-rolling-console-bridge-vendor (1.10.1-1trixie) trixie; urgency=high
+
+  * Remove custom ament_cppcheck usage. (#49 <https://github.com/ros2/console_bridge_vendor/issues/49>)
+    ament_cppcheck has been effectively dead since 2022, when it was disabled for
+    the 2.x versions having very long scan times.  We haven't seemed to miss it
+    in the intervening 4 years, so I think it is time to stop using it at all.
+    Remove the custom ament_cppcheck setup in this repository.
+  * Use the SPDX identifier Apache-2.0 in package.xml license tags (#48 <https://github.com/ros2/console_bridge_vendor/issues/48>)
+    The <license> tags spelled the license as prose ("Apache License 2.0",
+    "Apache 2.0"). Use the SPDX identifier instead so the declaration can be
+    matched mechanically. The license itself does not change.
+    Assisted-by: Claude Code:claude-opus-5 [git, gh]
+  * use C++ 20 in default. (#47 <https://github.com/ros2/console_bridge_vendor/issues/47>)
+  * Contributors: Chris Lalancette, Michael Carroll, Tomoya Fujita
+
+ -- "Scott K Logan" <scott@openrobotics.org>  Wed, 23 Dec 2026 06:00:00 -0000
+
+ros-rolling-console-bridge-vendor (1.10.0-1trixie) trixie; urgency=high
+
+
+
+ -- "Scott K Logan" <scott@openrobotics.org>  Wed, 06 May 2026 05:00:00 -0000
+
+ros-rolling-console-bridge-vendor (1.9.1-1trixie) trixie; urgency=high
+
+  * Update CMake version here and console_bridge (#44 <https://github.com/ros2/console_bridge_vendor/issues/44>)
+  * Contributors: Alejandro Hernández Cordero
+
+ -- "Scott K Logan" <scott@openrobotics.org>  Tue, 01 Jul 2025 05:00:00 -0000
+
+ros-rolling-console-bridge-vendor (1.9.0-1trixie) trixie; urgency=high
+
+  * Remove CODEOWNERS and mirror-rolling-to-master workflow. (#42 <https://github.com/ros2/console_bridge_vendor/issues/42>)
+  * Contributors: Chris Lalancette
+
+ -- "Scott K Logan" <scott@openrobotics.org>  Fri, 25 Apr 2025 05:00:00 -0000
+
+ros-rolling-console-bridge-vendor (1.8.0-1trixie) trixie; urgency=high
+
+  * Update quality declaration doc (#41 <https://github.com/ros2/console_bridge_vendor/issues/41>)
+  * Contributors: Christophe Bedard
+
+ -- "Scott K Logan" <scott@openrobotics.org>  Fri, 26 Apr 2024 05:00:00 -0000
+
+
