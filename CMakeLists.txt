@@ -1,8 +1,8 @@
-cmake_minimum_required(VERSION 3.13)
+cmake_minimum_required(VERSION 3.20)
 project(console_bridge_vendor)
 
 if(NOT CMAKE_CXX_STANDARD)
-  set(CMAKE_CXX_STANDARD 17)
+  set(CMAKE_CXX_STANDARD 20)
   set(CMAKE_CXX_STANDARD_REQUIRED ON)
 endif()
 
@@ -18,7 +18,7 @@ find_package(console_bridge 1.0.1 QUIET)
 ament_vendor(console_bridge_vendor
   SATISFIED ${console_bridge_FOUND}
   VCS_URL https://github.com/ros/console_bridge.git
-  VCS_VERSION 0828d846f2d4940b4e2b5075c6c724991d0cd308
+  VCS_VERSION 81ec67f6daf3cd19ef506e00f02efb1645597b9c
   GLOBAL_HOOK
 )
 
@@ -41,9 +41,6 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 
   find_package(performance_test_fixture REQUIRED)
-  # Give cppcheck hints about macro definitions coming from outside this package
-  get_target_property(ament_cmake_cppcheck_ADDITIONAL_INCLUDE_DIRS
-    performance_test_fixture::performance_test_fixture INTERFACE_INCLUDE_DIRECTORIES)
 
   add_performance_test(benchmark_log test/benchmark/benchmark_log.cpp)
   if(TARGET benchmark_log)

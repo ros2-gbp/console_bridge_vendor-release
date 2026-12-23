@@ -4,7 +4,7 @@
   schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="2">
   <name>console_bridge_vendor</name>
-  <version>1.7.2</version>
+  <version>1.10.1</version>
   <description>
     Wrapper around console_bridge, providing nothing but a dependency on console_bridge, on some systems.
     On others, it provides an ExternalProject build of console_bridge.
@@ -12,7 +12,7 @@
 
   <maintainer email="scott@openrobotics.org">Scott K Logan</maintainer>
 
-  <license>Apache License 2.0</license>  <!-- the contents of this package are Apache 2.0 -->
+  <license>Apache-2.0</license>  <!-- the contents of this package are Apache 2.0 -->
   <license>BSD</license>  <!-- console_bridge is BSD -->
 
   <url type="website">https://github.com/ros/console_bridge</url>
